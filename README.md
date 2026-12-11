@@ -15,9 +15,9 @@
 
   <br />
 
-  <!-- Animated Typing Subtitle -->
+  <!-- Animated Typing Subtitle (90s Arcade Pixel Font) -->
   <a href="https://github.com/bishalsarkar246800-spec">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=65&lines=B.Tech+CSE+(Data+Science+%26+Machine+Learning);Aspiring+Cloud+Data+Scientist+%7C+Backend+%26+DevOps+Builder" alt="Bishal Sarkar Subtitle" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=13&duration=3200&pause=1000&color=FFE44D&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=65&lines=B.Tech+CSE+(Data+Science+%26+Machine+Learning);Aspiring+Cloud+Data+Scientist+%7C+Backend+%26+DevOps" alt="Bishal Sarkar Subtitle" />
   </a>
 
   <!-- Opening Developer Quote -->
