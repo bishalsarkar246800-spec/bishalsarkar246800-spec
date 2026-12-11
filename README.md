@@ -11,7 +11,7 @@
 <!-- 2. RETRO 2D NAME BANNER & ANIMATED SUBTITLE                               -->
 <!-- ========================================================================= -->
 <div align="center">
-  <img src="./assets/name-banner.svg" width="760" alt="BISHAL SARKAR" />
+  <img src="./assets/retro-name-banner.svg" width="760" alt="BISHAL SARKAR" />
 
   <br />
 
@@ -77,7 +77,7 @@
       <td align="center" width="50%" valign="top">
         <br />
         <a href="https://github.com/bishalsarkar246800-spec/Vision">
-          <img src="./assets/vision-logo.png" width="96" height="96" alt="Vision App Logo" />
+          <img src="./assets/vision-app-icon.png" width="96" height="96" alt="Vision App Logo" />
         </a>
         <h3>
           <a href="https://github.com/bishalsarkar246800-spec/Vision">Vision</a>
@@ -99,7 +99,7 @@
       <td align="center" width="50%" valign="top">
         <br />
         <a href="https://github.com/bishalsarkar246800-spec/OmniDev-Studio">
-          <img src="./assets/omni-studio-logo.png" width="96" height="96" alt="Omni Studio Logo" />
+          <img src="./assets/omnidev-studio-icon.png" width="96" height="96" alt="Omni Studio Logo" />
         </a>
         <h3>
           <a href="https://github.com/bishalsarkar246800-spec/OmniDev-Studio">Omni Studio</a>
@@ -132,13 +132,10 @@
   </p>
 </div>
 
-<!-- Retro Pac-Man Divider (Anmol-Baranwal/Cool-GIFs-For-GitHub) -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="460" alt="Pac-Man Retro Divider" />
-</div>
+<br />
 
 <!-- ========================================================================= -->
-<!-- 5. TECH STACK & ARSENAL (CORE SKILLS + REPO-DETECTED TOOLS)               -->
+<!-- 5. TECH STACK & ARSENAL (CORE SKILLS)                                     -->
 <!-- ========================================================================= -->
 <div align="center">
   <h2>⚡ Tech Stack &amp; Developer Arsenal</h2>
@@ -201,10 +198,7 @@
   <img src="https://github.com/user-attachments/assets/fddcdbcd-5ea2-4416-9f59-ca7fd9394aca" width="220" alt="Let's Code" />
 </div>
 
-<!-- Retro Pac-Man Divider (Anmol-Baranwal/Cool-GIFs-For-GitHub) -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="460" alt="Pac-Man Retro Divider" />
-</div>
+<br />
 
 <!-- ========================================================================= -->
 <!-- 6. GITHUB CONTRIBUTION SNAKE GAME (AUTO-UPDATED VIA GITHUB ACTIONS)       -->
